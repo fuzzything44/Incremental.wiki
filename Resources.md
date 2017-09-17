@@ -13,7 +13,8 @@ The unlimited resources in the game are:
 * [Diamond](#diamond)
 * [Jewelry](#jewelry)
 * [Oil](#oil)
-
+* [Paper](#paper)
+* [Ink](#ink)
 
 ### Money
 Money is the basic starting resource. At the start of the game, you begin with 10 money. It is generated at a rate of 1/s by [Banks](bank), at a rate of 500/s by [Jewlery Stores](jewlery-store) and used up at a rate of 1/s by [Mines](mine) and [Logging Camps](logging).
@@ -35,6 +36,10 @@ Money is the basic starting resource. At the start of the game, you begin with 1
 ### Jewelry
 
 ### Oil
+
+### Paper
+
+### Ink
 
 ## Limited
 Limited resources, unlike unlimited, are not gained on a per-second basis. Instead, they are provided by some buildings existing (and being on). The only way to increase them is to increase the amount of generating buildings. The limited resources are [Energy](#energy) and [Mana](mana).
