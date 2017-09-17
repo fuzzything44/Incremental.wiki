@@ -1,6 +1,6 @@
 Welcome to the Crappy Incremental wiki!
 
 Learn more about
-* Resources
+* [Resources](/resources)
 * Buildings
 * Upgrades
