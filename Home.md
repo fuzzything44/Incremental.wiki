@@ -2,5 +2,5 @@ Welcome to the Crappy Incremental wiki!
 
 Learn more about
 * [Resources](resources)
-* Buildings
-* Upgrades
+* [Buildings](buildings)
+* [Upgrades](upgrades)
